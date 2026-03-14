@@ -1,0 +1,28 @@
+<!-- @if(type == 1)
+{
+    <h2>Hello type = {{type}}</h2>
+}
+@else {
+    <h2>Hello type = {{type}}</h2>
+
+}
+
+@for (item of types; track $index) {
+    <h2>hello {{item}}</h2>
+} -->
+
+
+<div class="p-8 mt-4">
+    <div class="flex mb-4">
+        <app-search (searchEvent)="onSearch($event)"></app-search>
+    </div>
+    <div class="flex flex-wrap">
+        @for (item of products; track $index) {
+            <div class="w-3.5/12 pr-6 mb-4">
+                <app-product-card [product]="item" ></app-product-card>
+            </div>
+        }
+    </div>
+</div>
+
+<!--(viewProduct)="onViewProduct($event)"-->
