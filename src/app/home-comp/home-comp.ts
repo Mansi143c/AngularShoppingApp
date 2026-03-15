@@ -3,6 +3,7 @@ import { ProductCard } from '../product-card/product-card';
 import { Search } from '../search/search';
 import { ProductService } from '../product-service';
 import { Product } from '../product';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-home-comp',
@@ -65,7 +66,7 @@ export class HomeComp {
 
 //////////////////////////New way of injecting services///////////////////////
 // ps = inject(ProductService)
-constructor(private ps : ProductService){}
+constructor(private ps : ProductService,private rt: Router){}
 
 products:Product[] =[]
 filteredProduct:Product[] =[]
@@ -81,7 +82,9 @@ ngOnInit()
 }
 
 onViewProduct(id:any)
-{console.log("Data passed from child to parent", id)}
+{console.log("Data passed from child to parent", id)
+  this.rt.navigateByUrl("/product/"+id)
+}
 
 onSearch(search:any)
 {
