@@ -1,0 +1,139 @@
+{
+    "products" : [
+  {
+    "id": "1",
+    "brand": "Laniege",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494590791/gBq4sp1W_-000000000494590791_1.jpg",
+    "currentPrice": "1000",
+    "standardPrice": "2000",
+    "discount": "50",
+    "name": "Glaze Craze Tinted Lip Serum"
+  },
+  {
+    "id": "2",
+    "brand": "Charlotte Tilbury",
+    "image": "https://images-static.nykaa.com/media/catalog/product/5/8/58f72865060542728485_1.jpg",
+    "currentPrice": "3650",
+    "standardPrice": "3650",
+    "discount": "NA",
+    "name": "Matte Revolution"
+  },
+  {
+    "id": "3",
+    "brand": "YSL",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494474896/gfovj_Wdn2i-000000000494474896_1.jpg",
+    "currentPrice": "4000",
+    "standardPrice": "4000",
+    "discount": "NA",
+    "name": "Rouge Pur Couture The Slim Radical Lipstick"
+  },
+  {
+    "id": "4",
+    "brand": "YSL",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494474874/IhX01L6MQeb-000000000494474874_1.jpg",
+    "currentPrice": "4300",
+    "standardPrice": "4300",
+    "discount": "NA",
+    "name": "Rouge Pur Couture Lipstick"
+  },
+  {
+    "id": "5",
+    "brand": "M.A.C",
+    "image": "https://img01.ztat.net/article/spp-media-p1/257a2fa8bcc748e2b9a55a768b7e4ed6/d58f793b1911464b9b936fe4584c94ad.jpg?imwidth=300&filter=packshot",
+    "currentPrice": "1150",
+    "standardPrice": "1150",
+    "discount": "NA",
+    "name": "MACximal Mini Matte Red Lipstick"
+  },
+  {
+    "id": "1",
+    "brand": "Laniege",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494590791/gBq4sp1W_-000000000494590791_1.jpg",
+    "currentPrice": "1000",
+    "standardPrice": "2000",
+    "discount": "50",
+    "name": "Glaze Craze Tinted Lip Serum"
+  },
+  {
+    "id": "2",
+    "brand": "Charlotte Tilbury",
+    "image": "https://images-static.nykaa.com/media/catalog/product/5/8/58f72865060542728485_1.jpg",
+    "currentPrice": "3650",
+    "standardPrice": "3650",
+    "discount": "NA",
+    "name": "Matte Revolution"
+  },
+  {
+    "id": "3",
+    "brand": "YSL",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494474896/gfovj_Wdn2i-000000000494474896_1.jpg",
+    "currentPrice": "4000",
+    "standardPrice": "4000",
+    "discount": "NA",
+    "name": "Rouge Pur Couture The Slim Radical Lipstick"
+  },
+  {
+    "id": "4",
+    "brand": "YSL",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494474874/IhX01L6MQeb-000000000494474874_1.jpg",
+    "currentPrice": "4300",
+    "standardPrice": "4300",
+    "discount": "NA",
+    "name": "Rouge Pur Couture Lipstick"
+  },
+  {
+    "id": "5",
+    "brand": "M.A.C",
+    "image": "https://img01.ztat.net/article/spp-media-p1/257a2fa8bcc748e2b9a55a768b7e4ed6/d58f793b1911464b9b936fe4584c94ad.jpg?imwidth=300&filter=packshot",
+    "currentPrice": "1150",
+    "standardPrice": "1150",
+    "discount": "NA",
+    "name": "MACximal Mini Matte Red Lipstick"
+  },
+  {
+    "id": "1",
+    "brand": "Laniege",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494590791/gBq4sp1W_-000000000494590791_1.jpg",
+    "currentPrice": "1000",
+    "standardPrice": "2000",
+    "discount": "50",
+    "name": "Glaze Craze Tinted Lip Serum"
+  },
+  {
+    "id": "2",
+    "brand": "Charlotte Tilbury",
+    "image": "https://images-static.nykaa.com/media/catalog/product/5/8/58f72865060542728485_1.jpg",
+    "currentPrice": "3650",
+    "standardPrice": "3650",
+    "discount": "NA",
+    "name": "Matte Revolution"
+  },
+  {
+    "id": "3",
+    "brand": "YSL",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494474896/gfovj_Wdn2i-000000000494474896_1.jpg",
+    "currentPrice": "4000",
+    "standardPrice": "4000",
+    "discount": "NA",
+    "name": "Rouge Pur Couture The Slim Radical Lipstick"
+  },
+  {
+    "id": "4",
+    "brand": "YSL",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494474874/IhX01L6MQeb-000000000494474874_1.jpg",
+    "currentPrice": "4300",
+    "standardPrice": "4300",
+    "discount": "NA",
+    "name": "Rouge Pur Couture Lipstick"
+  },
+  {
+    "id": "5",
+    "brand": "M.A.C",
+    "image": "https://img01.ztat.net/article/spp-media-p1/257a2fa8bcc748e2b9a55a768b7e4ed6/d58f793b1911464b9b936fe4584c94ad.jpg?imwidth=300&filter=packshot",
+    "currentPrice": "1150",
+    "standardPrice": "1150",
+    "discount": "NA",
+    "name": "MACximal Mini Matte Red Lipstick"
+  }
+]
+}

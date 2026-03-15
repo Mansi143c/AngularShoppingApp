@@ -1,6 +1,7 @@
 import { Component, Input, Output, EventEmitter} from '@angular/core';
 import {MatCardModule} from '@angular/material/card';
 import {MatButtonModule} from '@angular/material/button';
+import { Product } from '../product';
 
 
 @Component({
@@ -14,7 +15,7 @@ export class ProductCard {
 
   ////////////////////////Component communication////////////////////////////////////
 
-  @Input() product:any;
+  @Input() product!:Product;
   @Output() viewProduct=new EventEmitter<any>();
   view()
   {
