@@ -17,7 +17,7 @@
         <app-search (searchEvent)="onSearch($event)"></app-search>
     </div>
     <div class="flex flex-wrap">
-        @for (item of products; track $index) {
+        @for (item of filteredProduct; track $index) {
             <div class="w-3.5/12 pr-6 mb-4">
                 <app-product-card [product]="item" ></app-product-card>
             </div>

@@ -61,11 +61,24 @@ products = [
   },
 ]
 
+filteredProduct:any[] =[]
+
+ngOnInit()
+{
+  this.filteredProduct = this.products
+}
+
 onViewProduct(id:any)
 {console.log("Data passed from child to parent", id)}
 
 onSearch(search:any)
 {
-  console.log(search)
+  console.log("home: ",search)
+  if(search)
+  {  this.filteredProduct = this.products.filter(x=>x.name.includes(search))}
+  else
+  {  this.filteredProduct = this.products}
+
 }
+
 }

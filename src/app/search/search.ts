@@ -15,11 +15,11 @@ export class Search {
   @Output() searchEvent = new EventEmitter<string>()
 onSearch(){
   console.log("onSearch")
-  this.searchEvent.emit(this.var)
+  this.searchEvent.emit(this.data)
 }
-var:any=false;
+data:any;
 onChange(event:any){
-  console.log("on Change called", event.target)
-  this.var=event.target
+  console.log("on Change called", event.target.value)
+  this.data=event.target.value
 }
 }
