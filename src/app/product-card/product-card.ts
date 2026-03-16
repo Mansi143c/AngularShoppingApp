@@ -3,11 +3,13 @@ import {MatCardModule} from '@angular/material/card';
 import {MatButtonModule} from '@angular/material/button';
 import { Product } from '../product';
 import { Router } from '@angular/router';
+import { UpperCasePipe } from '@angular/common';
+import { RuppeePipe } from '../ruppee-pipe';
 
 
 @Component({
   selector: 'app-product-card',
-  imports: [MatCardModule, MatButtonModule],
+  imports: [MatCardModule, MatButtonModule, UpperCasePipe, RuppeePipe],     //Custom pipe
   templateUrl: './product-card.html',
   styleUrl: './product-card.css',
   standalone: true

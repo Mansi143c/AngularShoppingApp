@@ -6,8 +6,8 @@
         <mat-card-title>{{product.brand}}</mat-card-title>
         <mat-card-subtitle>{{product.name}}</mat-card-subtitle>
         <div class="flex gap-2">
-            <span>Rs. {{product.currentPrice}}</span>
-            <span><s>Rs. {{product.standardPrice}}</s></span>
+            <span>{{product.currentPrice | ruppee}}</span>
+            <span><s>{{product.standardPrice | ruppee}}</s></span>
             <span>{{product.discount}}% OFF</span>
         </div>
         <div class="flex justify-center">

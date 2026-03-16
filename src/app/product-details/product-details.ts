@@ -4,10 +4,11 @@ import {MatButtonModule} from '@angular/material/button';
 import { Product } from '../product';
 import { ProductService } from '../product-service';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { RuppeePipe } from '../ruppee-pipe';
 
 @Component({
   selector: 'app-product-details',
-  imports: [MatCardModule, MatButtonModule, RouterLink],
+  imports: [MatCardModule, MatButtonModule, RouterLink, RuppeePipe],      //Custom pipe
   templateUrl: './product-details.html',
   styleUrl: './product-details.css',
   standalone:true
