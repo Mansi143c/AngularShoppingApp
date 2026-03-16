@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { HomeComp } from './home-comp/home-comp';
+//import { HomeComp } from './home-comp/home-comp';
 
 export const routes: Routes = [
 

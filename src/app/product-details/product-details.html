@@ -1,1 +1,16 @@
-<p>product-details works!</p>
+<div class="flex justify-center">
+<mat-card class="shadow">
+      <img mat-card-image class="!h-65"
+      [src]="product.image">
+    <div class="p-4">
+        <mat-card-title>{{product.brand}}</mat-card-title>
+        <mat-card-subtitle>{{product.name}}</mat-card-subtitle>
+        <div class="flex gap-2">
+            <span>Rs. {{product.currentPrice}}</span>
+            <span><s>Rs. {{product.standardPrice}}</s></span>
+            <span>{{product.discount}}% OFF</span>
+        </div>
+        
+    </div>
+</mat-card>
+</div>

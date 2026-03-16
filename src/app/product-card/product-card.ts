@@ -2,6 +2,7 @@ import { Component, Input, Output, EventEmitter} from '@angular/core';
 import {MatCardModule} from '@angular/material/card';
 import {MatButtonModule} from '@angular/material/button';
 import { Product } from '../product';
+import { Router } from '@angular/router';
 
 
 @Component({
@@ -17,10 +18,13 @@ export class ProductCard {
 
   @Input() product!:Product;
   @Output() viewProduct=new EventEmitter<any>();
+  constructor(private rt:Router){}
   view()
   {
     console.log("View button clicked")
     this.viewProduct.emit(this.product?.id)
+     // this.rt.navigateByUrl("/product/"+this.product?.id)
+
     //console.log(this.product.id)
   }
 }

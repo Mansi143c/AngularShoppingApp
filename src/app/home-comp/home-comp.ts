@@ -3,11 +3,12 @@ import { ProductCard } from '../product-card/product-card';
 import { Search } from '../search/search';
 import { ProductService } from '../product-service';
 import { Product } from '../product';
-import { Router } from '@angular/router';
+import { Router, NavigationEnd} from '@angular/router';
+import { filter } from 'rxjs/operators';
 
 @Component({
   selector: 'app-home-comp',
-  imports: [ProductCard, Search],
+  imports: [ProductCard, Search ],
   templateUrl: './home-comp.html',
   styleUrl: './home-comp.css',
     standalone: true
@@ -71,19 +72,39 @@ constructor(private ps : ProductService,private rt: Router){}
 products:Product[] =[]
 filteredProduct:Product[] =[]
 
+
 ngOnInit()
 {
-  this.ps.getProducts().subscribe((data)=>{
+    console.log('HomeComp ngOnInit fired');
+    this.ps.getProducts().subscribe((data)=>{
     console.log(data)
     this.products = data
     this.filteredProduct = this.products
   })
-  
+ 
+
+  //********************************************testing navigation issue*********************************//
+
+  // this.rt.events
+  //   .pipe(filter(event => event instanceof NavigationEnd))
+  //   .subscribe(() => {
+  //     if (this.rt.url === '/') {
+  //       this.loadComponents();
+  //     }
+  //   });
+
+  //********************************************testing navigation issue*********************************//
+
 }
 
 onViewProduct(id:any)
-{console.log("Data passed from child to parent", id)
+{
+  console.log("Data passed from child to parent", id)
+
+//********************************************For Navigation*********************************//
   this.rt.navigateByUrl("/product/"+id)
+//********************************************For Navigation*********************************//
+
 }
 
 onSearch(search:any)

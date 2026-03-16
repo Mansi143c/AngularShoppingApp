@@ -13,4 +13,8 @@ export class ProductService {
   {
     return this.ps.get<Product[]>("http://localhost:3000/products")
   }
+  getProductById(id:number)
+  {
+    return this.ps.get<Product>("http://localhost:3000/products/"+id)
+  }
 }
