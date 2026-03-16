@@ -17,4 +17,13 @@ export class ProductService {
   {
     return this.ps.get<Product>("http://localhost:3000/products/"+id)
   }
+  addProductData(data:Product)
+  {
+    return this.ps.post<Product>("http://localhost:3000/products", data)
+
+  }
+  updateProduct(data:Product, id:number){
+    return this.ps.put<Product>("http://localhost:3000/products/"+id, data)
+
+  }
 }

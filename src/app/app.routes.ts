@@ -22,7 +22,15 @@ export const routes: Routes = [
 {
     path: 'product/:id',
     loadComponent:()=>import('./product-details/product-details').then(m=>m.ProductDetails)
-}
+},
+{
+    path: 'add',
+    loadComponent:()=>import('./add-product/add-product').then(m=>m.AddProduct)
+},
+{
+    path: 'edit/:id',
+    loadComponent:()=>import('./edit-product/edit-product').then(m=>m.EditProduct)
+},
 
 ];
 

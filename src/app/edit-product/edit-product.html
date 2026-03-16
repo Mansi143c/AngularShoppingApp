@@ -1,0 +1,32 @@
+<div class="p-8 mt-8 flex justify-center">
+    <form [formGroup]="productForm" class="shadow border w-9/10 p-4" (ngSubmit)="editProductMethod()">
+        <div class="flex flex-col">
+            <mat-form-field class="w-full"> 
+                <input matInput name="name" formControlName="name" placeholder="Enter product name">
+            </mat-form-field>
+
+            <mat-form-field class="w-full"> 
+                <input matInput name="brand" formControlName="brand" placeholder="Enter product brand">
+            </mat-form-field>
+
+            <mat-form-field class="w-full"> 
+                <input matInput name="image" formControlName="image" placeholder="Enter product image">
+            </mat-form-field>
+
+            <mat-form-field class="w-full"> 
+                <input matInput name="currentPrice" formControlName="currentPrice" placeholder="Enter product current price">
+            </mat-form-field>
+
+            <mat-form-field class="w-full"> 
+                <input matInput name="standardPrice" formControlName="standardPrice" placeholder="Enter product standard price">
+            </mat-form-field>
+
+            <mat-form-field class="w-full"> 
+                <input matInput name="discount" formControlName="discount" placeholder="Enter product discount">
+            </mat-form-field>
+        </div>
+        <div class="flex justify-center">
+            <button mat-raised-button color="primary" type="submit">Update</button>
+        </div>
+    </form>
+</div>
