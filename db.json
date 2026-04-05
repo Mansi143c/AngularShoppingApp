@@ -19,13 +19,13 @@
       "id": "2"
     },
     {
-      "id": "3",
+      "name": "Rouge Pur Couture The Slim Radical Lipsticks",
       "brand": "YSL",
       "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000494474896/gfovj_Wdn2i-000000000494474896_1.jpg",
       "currentPrice": "4000",
       "standardPrice": "4000",
       "discount": "NA",
-      "name": "Rouge Pur Couture The Slim Radical Lipstick"
+      "id": "3"
     },
     {
       "name": "Rouge Pur Couture Lipstick",
@@ -146,7 +146,7 @@
     },
     {
       "name": "Luxe Lipstick",
-      "brand": "Bobby Brown",
+      "brand": "Bobbi Brown",
       "image": "https://www.bobbibrown.co.uk/media/export/cms/products/v2_1080x1080/bb_sku_ER1212_1080x1080_0.jpg?width=1440&height=1440",
       "currentPrice": "2500",
       "standardPrice": "5000",
